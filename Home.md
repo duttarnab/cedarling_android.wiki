@@ -7,10 +7,22 @@ entity Access_token = {"aud": String,"iss": String, "jti": String, "client_id": 
 entity Workload = {};
 
 entity Issue = {};
-action "Update" appliesTo {
-  principal: [Workload, User, Role],
-  resource: [Issue],
-  context: {}
-};
+
+//actions
+    action Read appliesTo {
+        principal: [Workload, User, Role],
+        resource: [Issue],
+        context: {}
+    };
+    action Update appliesTo {
+        principal: [Workload, User, Role],
+        resource: [Issue],
+        context: {}
+    };
+    action Delete appliesTo {
+        principal: [Workload, User, Role],
+        resource: [Issue],
+        context: {}
+    };
 }
 ```
