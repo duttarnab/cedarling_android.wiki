@@ -2,7 +2,7 @@
 namespace Jans {
 entity id_token = {"aud": String,"iss": String, "sub": String};
 entity Role;
-entity User in [Role] = {};
+entity User in [Role] = { roles: set<Role> };
 entity Access_token = {"aud": String,"iss": String, "jti": String, "client_id": String};
 entity Workload = {};
 
