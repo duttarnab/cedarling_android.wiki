@@ -1,7 +1,7 @@
 ```
 permit(
     principal in User,
-    action == Action::"ViewMenu",
+    action == Action::"Read",
     resource in MenuItem
 )
 when {
