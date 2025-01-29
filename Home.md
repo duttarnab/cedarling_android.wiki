@@ -53,12 +53,7 @@ entity Issue = {};
                 "840da5d85403f35ea76519ed1a18a33989f855bf1cf8": {
                     "description": "simple policy example for principal user",
                     "creation_date": "2024-09-20T17:22:39.996050",
-                    "policy_content": "cGVybWl0CigKcHJpbmNpcGFsIGlzIEphbnM6OlVzZXIsCmFjdGlvbiBpbiBbSmFuczo6QWN0aW9uOjoiUmVhZCJdLApyZXNvdXJjZSBpcyBKYW5zOjpBcHBsaWNhdGlvbgopd2hlbnsKcmVzb3VyY2UubmFtZSA9PSAiU29tZSBBcHBsaWNhdGlvbiIKfTs="
-                },
-                "444da5d85403f35ea76519ed1a18a33989f855bf1cf8": {
-                    "description": "simple policy example for principal workload",
-                    "creation_date": "2024-09-20T17:22:39.996050",
-                    "policy_content": "cGVybWl0CigKcHJpbmNpcGFsIGlzIEphbnM6Oldvcmtsb2FkLAphY3Rpb24gaW4gW0phbnM6OkFjdGlvbjo6IlJlYWQiXSwKcmVzb3VyY2UgaXMgSmFuczo6QXBwbGljYXRpb24KKXdoZW57CnJlc291cmNlLm5hbWUgPT0gIlNvbWUgQXBwbGljYXRpb24iCn07"
+                    "policy_content": "cGVybWl0KAogICAgcHJpbmNpcGFsIGluIFVzZXIsCiAgICBhY3Rpb24gPT0gQWN0aW9uOjoiUmVhZCIsCiAgICByZXNvdXJjZSBpbiBNZW51SXRlbQopCndoZW4gewogICAgcHJpbmNpcGFsLnJvbGVzLnBlcm1pc3Npb25zLm1lbnVJdGVtcyBjb250YWlucyByZXNvdXJjZQp9Ow=="
                 }
             },
             "trusted_issuers": {
