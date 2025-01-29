@@ -1,4 +1,16 @@
 ```
+permit(
+    principal in User,
+    action == Action::"ViewMenu",
+    resource in MenuItem
+)
+when {
+    principal.roles.permissions.menuItems contains resource
+};
+```
+
+
+```
 namespace Jans {
 entity id_token = {"aud": String,"iss": String, "sub": String};
 entity Role = { permissions: set<Permission> };
